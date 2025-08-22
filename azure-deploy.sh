@@ -4,7 +4,7 @@
 # Login to Azure
 az login
 
-# Create resource group
+# Create resource group (try different regions if quota issues)
 az group create --name glassmorphic-chat-rg --location eastus
 
 # Create App Service plan (using your Enterprise benefits)
